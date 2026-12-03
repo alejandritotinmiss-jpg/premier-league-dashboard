@@ -85,7 +85,7 @@
       "tiros_imposibles": 0
     },
     "2026/27": {
-      "filas": 120,
+      "filas": 129,
       "completa": false,
       "equipos": 20,
       "columnas_correctas": true,
@@ -115,6 +115,6 @@
       "temporada": "2021/22"
     }
   ],
-  "filas_finales": 2400,
-  "fecha_ultimo_partido": "2026-11-29"
+  "filas_finales": 2409,
+  "fecha_ultimo_partido": "2026-12-02"
 }

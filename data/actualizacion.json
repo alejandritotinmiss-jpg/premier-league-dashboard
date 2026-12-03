@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion": "2026-11-30 19:28 UTC",
+  "ultima_actualizacion": "2026-12-03 15:08 UTC",
   "temporada": "2026/27",
-  "partidos_de_la_temporada": 120,
-  "partidos_nuevos": 10,
+  "partidos_de_la_temporada": 129,
+  "partidos_nuevos": 9,
   "celdas_corregidas": 0,
-  "fecha_ultimo_partido": "2026-11-29",
-  "partidos_totales": 2400,
+  "fecha_ultimo_partido": "2026-12-02",
+  "partidos_totales": 2409,
   "fuente_resultados": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
   "fuente_calendario": "https://fixturedownload.com/feed/json/epl-2026",
   "metodo": "automático (GitHub Actions)"

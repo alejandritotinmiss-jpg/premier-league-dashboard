@@ -4573,6 +4573,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2399,2026/27,2026-11-29,Local,Arsenal,Man City,2,2,13.0,5.0,6,18,4,0,1,E,0,1,0,12,29
 2407,2026/27,2026-12-02,Visitante,Arsenal,Brentford,1,1,17.0,6.0,3,11,2,0,1,E,0,1,0,13,30
 2419,2026/27,2026-12-06,Visitante,Arsenal,Tottenham,1,1,10.0,4.0,3,12,1,0,1,E,0,1,0,14,31
+2424,2026/27,2026-12-13,Local,Arsenal,Bournemouth,4,1,13.0,8.0,5,6,0,0,3,V,1,0,0,15,34
 2286,2026/27,2026-08-23,Visitante,Aston Villa,Brighton,0,4,6.0,0.0,2,11,3,1,0,D,0,0,1,1,0
 2299,2026/27,2026-08-31,Local,Aston Villa,Arsenal,0,1,7.0,0.0,2,17,3,0,0,D,0,0,1,2,0
 2307,2026/27,2026-09-05,Visitante,Aston Villa,Hull,0,0,13.0,1.0,4,5,0,0,1,E,0,1,0,3,1
@@ -4587,6 +4588,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2393,2026/27,2026-11-28,Visitante,Aston Villa,Ipswich,2,2,21.0,8.0,7,11,5,0,1,E,0,1,0,12,15
 2405,2026/27,2026-12-02,Local,Aston Villa,Everton,2,1,14.0,4.0,9,9,3,0,3,V,1,0,0,13,18
 2411,2026/27,2026-12-05,Local,Aston Villa,Crystal Palace,3,3,22.0,7.0,12,9,1,0,1,E,0,1,0,14,19
+2427,2026/27,2026-12-13,Visitante,Aston Villa,Coventry,6,0,17.0,8.0,6,10,2,0,3,V,1,0,0,15,22
 2287,2026/27,2026-08-23,Visitante,Bournemouth,Man City,1,2,5.0,4.0,3,11,2,0,0,D,0,0,1,1,0
 2292,2026/27,2026-08-29,Local,Bournemouth,Everton,1,1,17.0,5.0,10,11,3,0,1,E,0,1,0,2,1
 2301,2026/27,2026-09-05,Visitante,Bournemouth,Newcastle,2,2,17.0,5.0,3,17,3,0,1,E,0,1,0,3,2
@@ -4601,6 +4603,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2397,2026/27,2026-11-29,Visitante,Bournemouth,Fulham,2,1,11.0,6.0,2,13,5,1,3,V,1,0,0,12,21
 2406,2026/27,2026-12-02,Local,Bournemouth,Brighton,0,0,13.0,4.0,1,13,1,0,1,E,0,1,0,13,22
 2412,2026/27,2026-12-05,Local,Bournemouth,Hull,0,2,24.0,8.0,13,10,1,0,0,D,0,0,1,14,22
+2424,2026/27,2026-12-13,Visitante,Bournemouth,Arsenal,1,4,18.0,3.0,6,12,1,0,0,D,0,0,1,15,22
 2285,2026/27,2026-08-22,Local,Brentford,Tottenham,3,0,26.0,8.0,7,17,1,0,3,V,1,0,0,1,3
 2296,2026/27,2026-08-30,Visitante,Brentford,Leeds,1,1,22.0,5.0,6,13,4,0,1,E,0,1,0,2,4
 2302,2026/27,2026-09-05,Local,Brentford,Sunderland,1,1,12.0,2.0,4,19,3,0,1,E,0,1,0,3,5
@@ -4615,6 +4618,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2392,2026/27,2026-11-28,Visitante,Brentford,Man United,4,0,12.0,4.0,5,17,1,0,3,V,1,0,0,12,20
 2407,2026/27,2026-12-02,Local,Brentford,Arsenal,1,1,13.0,4.0,3,8,1,0,1,E,0,1,0,13,21
 2416,2026/27,2026-12-05,Local,Brentford,Man City,1,1,14.0,4.0,7,19,1,0,1,E,0,1,0,14,22
+2420,2026/27,2026-12-12,Visitante,Brentford,Fulham,2,0,13.0,4.0,2,9,1,0,3,V,1,0,0,15,25
 2286,2026/27,2026-08-23,Local,Brighton,Aston Villa,4,0,21.0,6.0,5,12,2,0,3,V,1,0,0,1,3
 2295,2026/27,2026-08-30,Visitante,Brighton,Chelsea,3,4,15.0,6.0,7,12,3,0,0,D,0,0,1,2,3
 2303,2026/27,2026-09-05,Local,Brighton,Leeds,1,1,20.0,5.0,7,13,3,0,1,E,0,1,0,3,4
@@ -4629,6 +4633,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2395,2026/27,2026-11-29,Local,Brighton,Newcastle,0,1,26.0,8.0,3,16,3,0,0,D,0,0,1,12,22
 2406,2026/27,2026-12-02,Visitante,Brighton,Bournemouth,0,0,15.0,3.0,7,19,2,0,1,E,0,1,0,13,23
 2415,2026/27,2026-12-05,Visitante,Brighton,Nott'm Forest,0,0,16.0,1.0,4,10,2,0,1,E,0,1,0,14,24
+2425,2026/27,2026-12-13,Local,Brighton,Everton,2,1,18.0,6.0,1,12,2,0,3,V,1,0,0,15,27
 2289,2026/27,2026-08-24,Visitante,Chelsea,Fulham,3,2,18.0,6.0,4,7,3,0,3,V,1,0,0,1,3
 2295,2026/27,2026-08-30,Local,Chelsea,Brighton,4,3,17.0,6.0,4,6,1,0,3,V,1,0,0,2,6
 2309,2026/27,2026-09-06,Visitante,Chelsea,Arsenal,1,2,13.0,5.0,3,16,4,0,0,D,0,0,1,3,6
@@ -4643,6 +4648,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2390,2026/27,2026-11-27,Visitante,Chelsea,Nott'm Forest,2,3,9.0,3.0,2,11,3,0,0,D,0,0,1,12,16
 2401,2026/27,2026-12-02,Local,Chelsea,Crystal Palace,2,1,24.0,10.0,12,4,1,0,3,V,1,0,0,13,19
 2410,2026/27,2026-12-05,Local,Chelsea,Liverpool,3,0,23.0,10.0,7,13,4,0,3,V,1,0,0,14,22
+2423,2026/27,2026-12-12,Visitante,Chelsea,Man City,3,3,7.0,3.0,5,9,4,0,1,E,0,1,0,15,23
 2280,2026/27,2026-08-21,Visitante,Coventry,Arsenal,0,3,4.0,1.0,2,13,1,0,0,D,0,0,1,1,0
 2293,2026/27,2026-08-29,Local,Coventry,Hull,0,1,11.0,3.0,6,11,1,0,0,D,0,0,1,2,0
 2305,2026/27,2026-09-05,Visitante,Coventry,Man City,0,1,12.0,3.0,5,17,2,0,0,D,0,0,1,3,0
@@ -4657,6 +4663,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2391,2026/27,2026-11-28,Visitante,Coventry,Leeds,0,3,8.0,3.0,3,11,1,0,0,D,0,0,1,12,12
 2400,2026/27,2026-12-01,Local,Coventry,Ipswich,2,0,21.0,8.0,4,8,0,0,3,V,1,0,0,13,15
 2414,2026/27,2026-12-05,Visitante,Coventry,Man United,1,3,10.0,6.0,5,10,2,0,0,D,0,0,1,14,15
+2427,2026/27,2026-12-13,Local,Coventry,Aston Villa,0,6,14.0,0.0,4,11,2,0,0,D,0,0,1,15,15
 2282,2026/27,2026-08-22,Visitante,Crystal Palace,Everton,0,2,11.0,4.0,0,15,1,0,0,D,0,0,1,1,0
 2290,2026/27,2026-08-28,Local,Crystal Palace,Man City,1,4,9.0,1.0,2,8,1,0,0,D,0,0,1,2,0
 2304,2026/27,2026-09-05,Visitante,Crystal Palace,Fulham,3,2,10.0,5.0,1,7,0,0,3,V,1,0,0,3,3
@@ -4671,6 +4678,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2396,2026/27,2026-11-29,Local,Crystal Palace,Hull,2,3,9.0,4.0,5,9,1,0,0,D,0,0,1,12,7
 2401,2026/27,2026-12-02,Visitante,Crystal Palace,Chelsea,1,2,9.0,2.0,1,12,4,0,0,D,0,0,1,13,7
 2411,2026/27,2026-12-05,Visitante,Crystal Palace,Aston Villa,3,3,5.0,4.0,0,12,5,0,1,E,0,1,0,14,8
+2428,2026/27,2026-12-13,Local,Crystal Palace,Man United,2,1,9.0,4.0,0,10,2,0,3,V,1,0,0,15,11
 2282,2026/27,2026-08-22,Local,Everton,Crystal Palace,2,0,16.0,5.0,4,5,0,0,3,V,1,0,0,1,3
 2292,2026/27,2026-08-29,Visitante,Everton,Bournemouth,1,1,13.0,7.0,7,14,2,0,1,E,0,1,0,2,4
 2308,2026/27,2026-09-06,Local,Everton,Man United,2,2,18.0,6.0,4,7,3,0,1,E,0,1,0,3,5
@@ -4685,6 +4693,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2394,2026/27,2026-11-29,Local,Everton,Liverpool,1,1,14.0,4.0,5,13,2,0,1,E,0,1,0,12,17
 2405,2026/27,2026-12-02,Visitante,Everton,Aston Villa,1,2,14.0,3.0,6,9,4,0,0,D,0,0,1,13,17
 2417,2026/27,2026-12-06,Local,Everton,Fulham,2,2,20.0,6.0,11,5,1,0,1,E,0,1,0,14,18
+2425,2026/27,2026-12-13,Visitante,Everton,Brighton,1,2,13.0,3.0,6,9,2,0,0,D,0,0,1,15,18
 2289,2026/27,2026-08-24,Local,Fulham,Chelsea,2,3,14.0,6.0,6,12,2,0,0,D,0,0,1,1,0
 2297,2026/27,2026-08-30,Visitante,Fulham,Sunderland,0,1,11.0,0.0,4,15,2,0,0,D,0,0,1,2,0
 2304,2026/27,2026-09-05,Local,Fulham,Crystal Palace,2,3,25.0,6.0,7,6,0,0,0,D,0,0,1,3,0
@@ -4699,6 +4708,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2397,2026/27,2026-11-29,Local,Fulham,Bournemouth,1,2,8.0,3.0,3,15,2,0,0,D,0,0,1,12,11
 2409,2026/27,2026-12-03,Visitante,Fulham,Tottenham,1,1,9.0,2.0,1,8,2,0,1,E,0,1,0,13,12
 2417,2026/27,2026-12-06,Visitante,Fulham,Everton,2,2,15.0,6.0,5,12,2,0,1,E,0,1,0,14,13
+2420,2026/27,2026-12-12,Local,Fulham,Brentford,0,2,22.0,7.0,8,13,3,0,0,D,0,0,1,15,13
 2281,2026/27,2026-08-22,Local,Hull,Man United,2,0,8.0,4.0,1,10,2,0,3,V,1,0,0,1,3
 2293,2026/27,2026-08-29,Visitante,Hull,Coventry,1,0,6.0,2.0,2,8,4,0,3,V,1,0,0,2,6
 2307,2026/27,2026-09-05,Local,Hull,Aston Villa,0,0,11.0,4.0,3,10,2,0,1,E,0,1,0,3,7
@@ -4713,6 +4723,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2396,2026/27,2026-11-29,Visitante,Hull,Crystal Palace,3,2,11.0,5.0,5,11,4,0,3,V,1,0,0,12,17
 2402,2026/27,2026-12-02,Local,Hull,Nott'm Forest,1,1,17.0,6.0,8,11,3,0,1,E,0,1,0,13,18
 2412,2026/27,2026-12-05,Visitante,Hull,Bournemouth,2,0,6.0,4.0,2,9,2,0,3,V,1,0,0,14,21
+2429,2026/27,2026-12-14,Local,Hull,Tottenham,2,0,11.0,5.0,5,14,4,0,3,V,1,0,0,15,24
 2283,2026/27,2026-08-22,Local,Ipswich,Sunderland,2,1,10.0,3.0,3,12,0,0,3,V,1,0,0,1,3
 2298,2026/27,2026-08-30,Visitante,Ipswich,Man United,2,5,9.0,5.0,4,12,3,0,0,D,0,0,1,2,3
 2300,2026/27,2026-09-04,Local,Ipswich,Liverpool,0,2,14.0,5.0,4,6,1,0,0,D,0,0,1,3,3
@@ -4727,6 +4738,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2393,2026/27,2026-11-28,Local,Ipswich,Aston Villa,2,2,14.0,5.0,4,16,2,0,1,E,0,1,0,12,12
 2400,2026/27,2026-12-01,Visitante,Ipswich,Coventry,0,2,13.0,2.0,7,13,2,0,0,D,0,0,1,13,12
 2413,2026/27,2026-12-05,Visitante,Ipswich,Leeds,1,2,6.0,1.0,2,12,3,0,0,D,0,0,1,14,12
+2421,2026/27,2026-12-12,Local,Ipswich,Newcastle,0,3,13.0,2.0,5,12,4,0,0,D,0,0,1,15,12
 2284,2026/27,2026-08-22,Visitante,Leeds,Nott'm Forest,1,0,11.0,3.0,2,14,1,0,3,V,1,0,0,1,3
 2296,2026/27,2026-08-30,Local,Leeds,Brentford,1,1,12.0,2.0,5,5,0,0,1,E,0,1,0,2,4
 2303,2026/27,2026-09-05,Visitante,Leeds,Brighton,1,1,10.0,5.0,6,16,3,0,1,E,0,1,0,3,5
@@ -4741,6 +4753,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2391,2026/27,2026-11-28,Local,Leeds,Coventry,3,0,22.0,6.0,9,12,1,0,3,V,1,0,0,12,20
 2404,2026/27,2026-12-02,Visitante,Leeds,Man City,0,2,9.0,1.0,5,13,0,0,0,D,0,0,1,13,20
 2413,2026/27,2026-12-05,Local,Leeds,Ipswich,2,1,10.0,3.0,3,14,2,0,3,V,1,0,0,14,23
+2422,2026/27,2026-12-12,Visitante,Leeds,Liverpool,0,0,12.0,1.0,3,8,1,0,1,E,0,1,0,15,24
 2288,2026/27,2026-08-23,Visitante,Liverpool,Newcastle,2,2,27.0,7.0,6,15,3,0,1,E,0,1,0,1,1
 2291,2026/27,2026-08-29,Local,Liverpool,Nott'm Forest,2,2,13.0,4.0,3,13,4,0,1,E,0,1,0,2,2
 2300,2026/27,2026-09-04,Visitante,Liverpool,Ipswich,2,0,10.0,7.0,3,13,3,0,3,V,1,0,0,3,5
@@ -4755,6 +4768,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2394,2026/27,2026-11-29,Visitante,Liverpool,Everton,1,1,21.0,3.0,9,8,1,0,1,E,0,1,0,12,22
 2403,2026/27,2026-12-02,Local,Liverpool,Sunderland,2,1,27.0,7.0,10,6,1,0,3,V,1,0,0,13,25
 2410,2026/27,2026-12-05,Visitante,Liverpool,Chelsea,0,3,9.0,2.0,3,13,5,1,0,D,0,0,1,14,25
+2422,2026/27,2026-12-12,Local,Liverpool,Leeds,0,0,18.0,7.0,9,17,2,0,1,E,0,1,0,15,26
 2287,2026/27,2026-08-23,Local,Man City,Bournemouth,2,1,13.0,6.0,8,11,1,0,3,V,1,0,0,1,3
 2290,2026/27,2026-08-28,Visitante,Man City,Crystal Palace,4,1,18.0,9.0,6,11,2,0,3,V,1,0,0,2,6
 2305,2026/27,2026-09-05,Local,Man City,Coventry,1,0,15.0,4.0,4,7,1,0,3,V,1,0,0,3,9
@@ -4769,6 +4783,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2399,2026/27,2026-11-29,Visitante,Man City,Arsenal,2,2,15.0,5.0,3,14,4,0,1,E,0,1,0,12,23
 2404,2026/27,2026-12-02,Local,Man City,Leeds,2,0,11.0,3.0,5,9,0,0,3,V,1,0,0,13,26
 2416,2026/27,2026-12-05,Visitante,Man City,Brentford,1,1,17.0,7.0,4,15,1,0,1,E,0,1,0,14,27
+2423,2026/27,2026-12-12,Local,Man City,Chelsea,3,3,15.0,6.0,13,14,2,0,1,E,0,1,0,15,28
 2281,2026/27,2026-08-22,Visitante,Man United,Hull,0,2,21.0,5.0,6,9,1,0,0,D,0,0,1,1,0
 2298,2026/27,2026-08-30,Local,Man United,Ipswich,5,2,33.0,11.0,8,7,1,0,3,V,1,0,0,2,3
 2308,2026/27,2026-09-06,Visitante,Man United,Everton,2,2,14.0,3.0,3,11,3,0,1,E,0,1,0,3,4
@@ -4783,6 +4798,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2392,2026/27,2026-11-28,Local,Man United,Brentford,0,4,25.0,8.0,5,9,3,0,0,D,0,0,1,12,8
 2408,2026/27,2026-12-02,Visitante,Man United,Newcastle,1,2,13.0,3.0,3,11,3,0,0,D,0,0,1,13,8
 2414,2026/27,2026-12-05,Local,Man United,Coventry,3,1,25.0,10.0,4,14,1,0,3,V,1,0,0,14,11
+2428,2026/27,2026-12-13,Visitante,Man United,Crystal Palace,1,2,25.0,8.0,10,11,1,0,0,D,0,0,1,15,11
 2288,2026/27,2026-08-23,Local,Newcastle,Liverpool,2,2,13.0,4.0,2,16,5,0,1,E,0,1,0,1,1
 2294,2026/27,2026-08-29,Visitante,Newcastle,Tottenham,2,0,11.0,2.0,7,9,2,0,3,V,1,0,0,2,4
 2301,2026/27,2026-09-05,Local,Newcastle,Bournemouth,2,2,8.0,2.0,4,19,2,0,1,E,0,1,0,3,5
@@ -4797,6 +4813,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2395,2026/27,2026-11-29,Visitante,Newcastle,Brighton,1,0,6.0,2.0,5,12,4,0,3,V,1,0,0,12,16
 2408,2026/27,2026-12-02,Local,Newcastle,Man United,2,1,12.0,5.0,4,15,3,0,3,V,1,0,0,13,19
 2418,2026/27,2026-12-06,Local,Newcastle,Sunderland,0,1,20.0,4.0,16,13,3,1,0,D,0,0,1,14,19
+2421,2026/27,2026-12-12,Visitante,Newcastle,Ipswich,3,0,12.0,3.0,4,11,2,0,3,V,1,0,0,15,22
 2284,2026/27,2026-08-22,Local,Nott'm Forest,Leeds,0,1,12.0,2.0,3,15,2,0,0,D,0,0,1,1,0
 2291,2026/27,2026-08-29,Visitante,Nott'm Forest,Liverpool,2,2,12.0,3.0,5,10,2,0,1,E,0,1,0,2,1
 2306,2026/27,2026-09-05,Local,Nott'm Forest,Tottenham,0,0,12.0,2.0,2,22,2,0,1,E,0,1,0,3,2
@@ -4811,6 +4828,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2390,2026/27,2026-11-27,Local,Nott'm Forest,Chelsea,3,2,10.0,7.0,1,15,2,0,3,V,1,0,0,12,12
 2402,2026/27,2026-12-02,Visitante,Nott'm Forest,Hull,1,1,12.0,4.0,2,13,1,0,1,E,0,1,0,13,13
 2415,2026/27,2026-12-05,Local,Nott'm Forest,Brighton,0,0,14.0,2.0,5,9,1,0,1,E,0,1,0,14,14
+2426,2026/27,2026-12-13,Visitante,Nott'm Forest,Sunderland,2,2,13.0,5.0,2,19,3,0,1,E,0,1,0,15,15
 2283,2026/27,2026-08-22,Visitante,Sunderland,Ipswich,1,2,11.0,4.0,5,14,3,0,0,D,0,0,1,1,0
 2297,2026/27,2026-08-30,Local,Sunderland,Fulham,1,0,12.0,4.0,3,10,0,0,3,V,1,0,0,2,3
 2302,2026/27,2026-09-05,Visitante,Sunderland,Brentford,1,1,14.0,5.0,3,9,2,0,1,E,0,1,0,3,4
@@ -4825,6 +4843,7 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2398,2026/27,2026-11-29,Local,Sunderland,Tottenham,0,2,7.0,1.0,1,10,2,1,0,D,0,0,1,12,9
 2403,2026/27,2026-12-02,Visitante,Sunderland,Liverpool,1,2,10.0,2.0,2,8,1,0,0,D,0,0,1,13,9
 2418,2026/27,2026-12-06,Visitante,Sunderland,Newcastle,1,0,5.0,3.0,0,16,3,0,3,V,1,0,0,14,12
+2426,2026/27,2026-12-13,Local,Sunderland,Nott'm Forest,2,2,13.0,3.0,3,12,2,0,1,E,0,1,0,15,13
 2285,2026/27,2026-08-22,Visitante,Tottenham,Brentford,0,3,9.0,4.0,3,14,1,0,0,D,0,0,1,1,0
 2294,2026/27,2026-08-29,Local,Tottenham,Newcastle,0,2,17.0,6.0,9,15,1,0,0,D,0,0,1,2,0
 2306,2026/27,2026-09-05,Visitante,Tottenham,Nott'm Forest,0,0,11.0,0.0,10,14,2,0,1,E,0,1,0,3,1
@@ -4839,3 +4858,4 @@ PartidoID,Temporada,Fecha,Condicion,Equipo,Rival,GolesFavor,GolesContra,Tiros,Ti
 2398,2026/27,2026-11-29,Visitante,Tottenham,Sunderland,2,0,10.0,4.0,5,13,2,0,3,V,1,0,0,12,18
 2409,2026/27,2026-12-03,Local,Tottenham,Fulham,1,1,12.0,1.0,5,15,1,0,1,E,0,1,0,13,19
 2419,2026/27,2026-12-06,Local,Tottenham,Arsenal,1,1,13.0,4.0,3,16,2,0,1,E,0,1,0,14,20
+2429,2026/27,2026-12-14,Visitante,Tottenham,Hull,0,2,21.0,6.0,12,9,3,0,0,D,0,0,1,15,20

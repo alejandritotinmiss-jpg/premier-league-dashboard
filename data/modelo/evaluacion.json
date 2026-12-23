@@ -15,10 +15,10 @@
   },
   "c_elegido": 0.1,
   "log_loss_en_validacion_por_c": {
-    "0.01": 0.9903650783197729,
+    "0.01": 0.9903650783197728,
     "0.1": 0.9900364751461648,
-    "1.0": 0.9906427022714009,
-    "10.0": 0.990864163994177
+    "1.0": 0.9906427022714005,
+    "10.0": 0.9908641639941762
   },
   "validacion": {
     "entrenamiento": {
@@ -253,8 +253,8 @@
         "accuracy": 0.5763157894736842,
         "balanced_accuracy": 0.4775377468060395,
         "f1_macro": 0.4216089254257193,
-        "log_loss": 0.9445070835535363,
-        "brier": 0.5561673479408782,
+        "log_loss": 0.9445070835535331,
+        "brier": 0.5561673479408766,
         "por_clase": {
           "Victoria local": {
             "precision": 0.5975103734439834,
@@ -471,8 +471,8 @@
         "accuracy": 0.48947368421052634,
         "balanced_accuracy": 0.43383149231102447,
         "f1_macro": 0.36650378195870514,
-        "log_loss": 1.0346958649906965,
-        "brier": 0.6213948656830683,
+        "log_loss": 1.0346958649906968,
+        "brier": 0.6213948656830685,
         "por_clase": {
           "Victoria local": {
             "precision": 0.5204918032786885,
@@ -580,8 +580,8 @@
         "accuracy": 0.44375,
         "balanced_accuracy": 0.3924022837066315,
         "f1_macro": 0.32505249811799203,
-        "log_loss": 1.0615281266840273,
-        "brier": 0.6385412961740095,
+        "log_loss": 1.0615281266840235,
+        "brier": 0.6385412961740067,
         "por_clase": {
           "Victoria local": {
             "precision": 0.4818181818181818,
@@ -678,31 +678,31 @@
     {
       "tramo": "0-20 %",
       "casos": 769,
-      "probabilidad_media": 0.14061298449270027,
+      "probabilidad_media": 0.140612984492698,
       "frecuencia_real": 0.1755526657997399
     },
     {
       "tramo": "20-40 %",
       "casos": 1950,
-      "probabilidad_media": 0.2704730187395183,
+      "probabilidad_media": 0.270473018739518,
       "frecuencia_real": 0.2743589743589744
     },
     {
       "tramo": "40-60 %",
       "casos": 781,
-      "probabilidad_media": 0.4949449944244842,
+      "probabilidad_media": 0.4949449944244847,
       "frecuencia_real": 0.4673495518565941
     },
     {
       "tramo": "60-80 %",
       "casos": 360,
-      "probabilidad_media": 0.6787719384392651,
+      "probabilidad_media": 0.6787719384392698,
       "frecuencia_real": 0.6388888888888888
     },
     {
       "tramo": "80-100 %",
       "casos": 40,
-      "probabilidad_media": 0.8384072474848818,
+      "probabilidad_media": 0.8384072474848832,
       "frecuencia_real": 0.875
     }
   ],

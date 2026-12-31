@@ -15,10 +15,10 @@
   },
   "c_elegido": 0.1,
   "log_loss_en_validacion_por_c": {
-    "0.01": 0.9903650783197729,
+    "0.01": 0.9903650783197728,
     "0.1": 0.9900364751461648,
-    "1.0": 0.9906427022714009,
-    "10.0": 0.990864163994177
+    "1.0": 0.9906427022714005,
+    "10.0": 0.9908641639941762
   },
   "validacion": {
     "entrenamiento": {
@@ -136,100 +136,100 @@
     },
     "prueba": {
       "desde": "2025-08-15",
-      "hasta": "2026-12-27",
-      "partidos": 550
+      "hasta": "2026-12-30",
+      "partidos": 560
     },
     "modelo": {
-      "partidos": 550,
-      "accuracy": 0.4727272727272727,
-      "balanced_accuracy": 0.4197530864197531,
-      "f1_macro": 0.3527574792330273,
-      "log_loss": 1.0477167766033244,
-      "brier": 0.6298058791802795,
+      "partidos": 560,
+      "accuracy": 0.4732142857142857,
+      "balanced_accuracy": 0.42227288078351904,
+      "f1_macro": 0.3546102557960265,
+      "log_loss": 1.0460680571647671,
+      "brier": 0.6285861960349479,
       "por_clase": {
         "Victoria local": {
-          "precision": 0.5069637883008357,
-          "recall": 0.7777777777777778,
-          "f1": 0.6138279932546374,
-          "partidos_reales": 234,
-          "veces_predicho": 359
+          "precision": 0.5041322314049587,
+          "recall": 0.7787234042553192,
+          "f1": 0.6120401337792643,
+          "partidos_reales": 235,
+          "veces_predicho": 363
         },
         "Empate": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
-          "partidos_reales": 154,
+          "partidos_reales": 157,
           "veces_predicho": 2
         },
         "Victoria visitante": {
-          "precision": 0.4126984126984127,
-          "recall": 0.48148148148148145,
-          "f1": 0.4444444444444444,
-          "partidos_reales": 162,
-          "veces_predicho": 189
+          "precision": 0.4205128205128205,
+          "recall": 0.4880952380952381,
+          "f1": 0.45179063360881544,
+          "partidos_reales": 168,
+          "veces_predicho": 195
         }
       },
       "matriz_confusion": [
         [
-          182,
+          183,
           1,
           51
         ],
         [
-          94,
+          95,
           0,
-          60
+          62
         ],
         [
-          83,
+          85,
           1,
-          78
+          82
         ]
       ]
     },
     "baseline": {
-      "partidos": 550,
-      "accuracy": 0.4254545454545455,
+      "partidos": 560,
+      "accuracy": 0.41964285714285715,
       "balanced_accuracy": 0.3333333333333333,
-      "f1_macro": 0.19897959183673472,
-      "log_loss": 1.0869396686642478,
-      "brier": 0.6575906100478469,
+      "f1_macro": 0.1970649895178197,
+      "log_loss": 1.0889052645055728,
+      "brier": 0.6590648496240601,
       "por_clase": {
         "Victoria local": {
-          "precision": 0.4254545454545455,
+          "precision": 0.41964285714285715,
           "recall": 1.0,
-          "f1": 0.5969387755102041,
-          "partidos_reales": 234,
-          "veces_predicho": 550
+          "f1": 0.5911949685534591,
+          "partidos_reales": 235,
+          "veces_predicho": 560
         },
         "Empate": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
-          "partidos_reales": 154,
+          "partidos_reales": 157,
           "veces_predicho": 0
         },
         "Victoria visitante": {
           "precision": 0.0,
           "recall": 0.0,
           "f1": 0.0,
-          "partidos_reales": 162,
+          "partidos_reales": 168,
           "veces_predicho": 0
         }
       },
       "matriz_confusion": [
         [
-          234,
+          235,
           0,
           0
         ],
         [
-          154,
+          157,
           0,
           0
         ],
         [
-          162,
+          168,
           0,
           0
         ]
@@ -253,8 +253,8 @@
         "accuracy": 0.5763157894736842,
         "balanced_accuracy": 0.4775377468060395,
         "f1_macro": 0.4216089254257193,
-        "log_loss": 0.9445070835535363,
-        "brier": 0.5561673479408782,
+        "log_loss": 0.9445070835535331,
+        "brier": 0.5561673479408766,
         "por_clase": {
           "Victoria local": {
             "precision": 0.5975103734439834,
@@ -471,8 +471,8 @@
         "accuracy": 0.48947368421052634,
         "balanced_accuracy": 0.43383149231102447,
         "f1_macro": 0.36650378195870514,
-        "log_loss": 1.0346958649906965,
-        "brier": 0.6213948656830683,
+        "log_loss": 1.0346958649906968,
+        "brier": 0.6213948656830685,
         "por_clase": {
           "Victoria local": {
             "precision": 0.5204918032786885,
@@ -572,100 +572,100 @@
       },
       "prueba": {
         "desde": "2026-08-21",
-        "hasta": "2026-12-27",
-        "partidos": 170
+        "hasta": "2026-12-30",
+        "partidos": 180
       },
       "modelo": {
-        "partidos": 170,
-        "accuracy": 0.45294117647058824,
-        "balanced_accuracy": 0.40509259259259256,
-        "f1_macro": 0.33533223049352084,
-        "log_loss": 1.0601949024747148,
-        "brier": 0.6381387980628577,
+        "partidos": 180,
+        "accuracy": 0.45555555555555555,
+        "balanced_accuracy": 0.4145949602570607,
+        "f1_macro": 0.34263104050069204,
+        "log_loss": 1.053883789812962,
+        "brier": 0.6335140513708868,
         "por_clase": {
           "Victoria local": {
-            "precision": 0.49122807017543857,
-            "recall": 0.7777777777777778,
-            "f1": 0.6021505376344086,
-            "partidos_reales": 72,
-            "veces_predicho": 114
+            "precision": 0.4830508474576271,
+            "recall": 0.7808219178082192,
+            "f1": 0.5968586387434555,
+            "partidos_reales": 73,
+            "veces_predicho": 118
           },
           "Empate": {
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0.0,
-            "partidos_reales": 50,
+            "partidos_reales": 53,
             "veces_predicho": 0
           },
           "Victoria visitante": {
-            "precision": 0.375,
-            "recall": 0.4375,
-            "f1": 0.40384615384615385,
-            "partidos_reales": 48,
-            "veces_predicho": 56
+            "precision": 0.4032258064516129,
+            "recall": 0.46296296296296297,
+            "f1": 0.43103448275862066,
+            "partidos_reales": 54,
+            "veces_predicho": 62
           }
         },
         "matriz_confusion": [
           [
-            56,
+            57,
             0,
             16
           ],
           [
-            31,
-            0,
-            19
-          ],
-          [
-            27,
+            32,
             0,
             21
+          ],
+          [
+            29,
+            0,
+            25
           ]
         ]
       },
       "baseline": {
-        "partidos": 170,
-        "accuracy": 0.4235294117647059,
+        "partidos": 180,
+        "accuracy": 0.40555555555555556,
         "balanced_accuracy": 0.3333333333333333,
-        "f1_macro": 0.19834710743801653,
-        "log_loss": 1.089412619633578,
-        "brier": 0.6591419586116996,
+        "f1_macro": 0.19235836627140976,
+        "log_loss": 1.0953253441239186,
+        "brier": 0.6635839950754079,
         "por_clase": {
           "Victoria local": {
-            "precision": 0.4235294117647059,
+            "precision": 0.40555555555555556,
             "recall": 1.0,
-            "f1": 0.5950413223140496,
-            "partidos_reales": 72,
-            "veces_predicho": 170
+            "f1": 0.5770750988142292,
+            "partidos_reales": 73,
+            "veces_predicho": 180
           },
           "Empate": {
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0.0,
-            "partidos_reales": 50,
+            "partidos_reales": 53,
             "veces_predicho": 0
           },
           "Victoria visitante": {
             "precision": 0.0,
             "recall": 0.0,
             "f1": 0.0,
-            "partidos_reales": 48,
+            "partidos_reales": 54,
             "veces_predicho": 0
           }
         },
         "matriz_confusion": [
           [
-            72,
+            73,
             0,
             0
           ],
           [
-            50,
+            53,
             0,
             0
           ],
           [
-            48,
+            54,
             0,
             0
           ]
@@ -677,37 +677,37 @@
   "calibracion": [
     {
       "tramo": "0-20 %",
-      "casos": 770,
-      "probabilidad_media": 0.14064151945079015,
-      "frecuencia_real": 0.17532467532467533
+      "casos": 772,
+      "probabilidad_media": 0.14071229306851082,
+      "frecuencia_real": 0.17487046632124353
     },
     {
       "tramo": "20-40 %",
-      "casos": 1970,
-      "probabilidad_media": 0.2704912206480826,
-      "frecuencia_real": 0.27411167512690354
+      "casos": 1991,
+      "probabilidad_media": 0.27064284148287016,
+      "frecuencia_real": 0.2737317930688096
     },
     {
       "tramo": "40-60 %",
-      "casos": 789,
-      "probabilidad_media": 0.4947181005773858,
-      "frecuencia_real": 0.46894803548795944
+      "casos": 795,
+      "probabilidad_media": 0.4947803630690383,
+      "frecuencia_real": 0.47044025157232705
     },
     {
       "tramo": "60-80 %",
-      "casos": 361,
-      "probabilidad_media": 0.6785857454050314,
-      "frecuencia_real": 0.6371191135734072
+      "casos": 362,
+      "probabilidad_media": 0.6785456735343489,
+      "frecuencia_real": 0.638121546961326
     },
     {
       "tramo": "80-100 %",
       "casos": 40,
-      "probabilidad_media": 0.8384072474848818,
+      "probabilidad_media": 0.8384072474848832,
       "frecuencia_real": 0.875
     }
   ],
   "modelo": "Regresión logística multinomial",
-  "version": "RL multinomial v1 · 2070 partidos · hasta 27/12/2026",
+  "version": "RL multinomial v1 · 2080 partidos · hasta 30/12/2026",
   "configuracion": {
     "solver": "lbfgs",
     "C": 0.1,
@@ -744,6 +744,6 @@
     "D",
     "A"
   ],
-  "partidos_de_entrenamiento_final": 2070,
-  "fecha_ultimo_partido": "2026-12-27"
+  "partidos_de_entrenamiento_final": 2080,
+  "fecha_ultimo_partido": "2026-12-30"
 }
